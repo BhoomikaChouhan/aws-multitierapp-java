@@ -139,7 +139,7 @@ This script will:
 
 ## 📸 Architecture Diagram
 
-<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/c63acfcd-ae2a-496c-8c81-308458bb4518" />
+<img width="1366" height="768" alt="awsm" src="https://github.com/user-attachments/assets/c22d6db3-dc82-4364-a3e5-3af46b7adcf1" />
 
 ---
 
